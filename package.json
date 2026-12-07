@@ -1,0 +1,1 @@
+{ "name": "appronight-root", "private": true, "scripts": { "dev": "npm --prefix pacoteDownload run dev", "install:app": "npm --prefix pacoteDownload install" } }

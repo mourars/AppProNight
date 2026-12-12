@@ -100,7 +100,7 @@ const stories = [
   { id: 1, user: "2G", venue: "Plano B", color: "#7c3aed", emoji: "🎸", time: "2m" },
   { id: 2, user: "Rios Sport Mix", venue: "Base", color: "#0ea5e9", emoji: "🎧", time: "8m" },
   { id: 3, user: "Cervejaria", venue: "Gazela", color: "#d97706", emoji: "🍺", time: "15m" },
-  { id: 4, user: "Torilex", venue: "Pérola", color: "#db2777", emoji: "🍷", time: "23m" },
+  { id: 4, user: "ProNight", venue: "Pérola", color: "#db2777", emoji: "🍷", time: "23m" },
   { id: 5, user: "RioMix", venue: "Plano B", color: "#059669", emoji: "🎵", time: "31m" },
 ];
 
@@ -204,7 +204,7 @@ const FeedScreen = ({ setScreen, setSelectedVenue }) => (
           fontSize: 24, fontWeight: 800, letterSpacing: -1,
           background: "linear-gradient(135deg, #c084fc, #fb7185)",
           WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent"
-        }}>TôRilex</div>
+        }}>ProNight</div>
       </div>
       <div style={{
         width: 38, height: 38, borderRadius: "50%",

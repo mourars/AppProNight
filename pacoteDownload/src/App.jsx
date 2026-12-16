@@ -5,7 +5,7 @@ const SCREENS = ["feed", "map", "story", "venue", "profile"];
 const venues = [
   {
     id: 1,
-    name: "Whiskeria do 2G",
+    name: "Whiskeria 2G",
     type: "Bar & Música Ao Vivo",
     category: "Bar",
     city: "Porto",

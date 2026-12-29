@@ -18,6 +18,7 @@ const venues = [
     color: "#1a0a2e",
     accent: "#dddddd",
     emoji: "🎸",
+    pin: { top: "30%", left: "30%" },
   },
   {
     id: 2,
@@ -34,6 +35,7 @@ const venues = [
     color: "#0a1a2e",
     accent: "#38bdf8",
     emoji: "RS",
+    pin: { top: "25%", left: "70%" },
   },
   {
     id: 3,
@@ -50,6 +52,7 @@ const venues = [
     color: "#1a1a0a",
     accent: "#fbbf24",
     emoji: "🍺",
+    pin: { top: "43%", left: "22" },
   },
   {
     id: 4,
@@ -66,6 +69,7 @@ const venues = [
     color: "#1a0a0a",
     accent: "#fb7185",
     emoji: "🍷",
+    pin: { top: "42%", left: "74%" },
   },
   {
     id: 5,
@@ -82,8 +86,9 @@ const venues = [
     color: "#091ade",
     accent: "#e60be2",
     emoji: "🍷",
+    pin: { top: "60%", left: "28%" },
   },
-    {
+  {
     id: 6,
     name: "Chororo Bar",
     type: "Bar & Música Ao Vivo",
@@ -98,6 +103,7 @@ const venues = [
     color: "#091ade",
     accent: "#e60be2",
     emoji: "🍷",
+    pin: { top: "62%", left: "70%" },
   },
 ];
 
@@ -364,32 +370,32 @@ const MapScreen = () => {
         ))}
 
         {/* Venue pins */}
-        {dots.map((d, i) => (
-  <div key={i} style={{
-    position: "absolute", top: d.top, left: d.left,
+        {venues.map(v => (
+  <div key={v.id} style={{
+    position: "absolute", top: v.pin.top, left: v.pin.left,
     transform: "translate(-50%, -50%)",
     display: "flex", flexDirection: "column", alignItems: "center"
   }}>
     <div style={{
       width: 44, height: 44, borderRadius: "50%",
-      background: `linear-gradient(135deg, ${d.v.accent}, ${d.v.accent}88)`,
+      background: `linear-gradient(135deg, ${v.accent}, ${v.accent}88)`,
       border: "2px solid rgba(255,255,255,0.2)",
       display: "flex", alignItems: "center", justifyContent: "center",
       fontSize: 20, cursor: "pointer",
-      boxShadow: `0 0 20px ${d.v.accent}66`,
+      boxShadow: `0 0 20px ${v.accent}66`,
       overflow: "hidden"
     }}>
-      {d.v.image
-        ? <img src={d.v.image} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-        : d.v.emoji
+      {v.image
+        ? <img src={v.image} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        : v.emoji
       }
     </div>
     <div style={{
       marginTop: 4, background: "rgba(13,13,20,0.9)",
-      border: `1px solid ${d.v.accent}44`,
+      border: `1px solid ${v.accent}44`,
       borderRadius: 8, padding: "2px 8px",
       fontSize: 10, color: "#fff", whiteSpace: "nowrap", fontWeight: 600
-    }}>{d.v.name}</div>
+    }}>{v.name}</div>
   </div>
 ))}
 
@@ -448,7 +454,7 @@ const MapScreen = () => {
           borderRadius: 18, padding: 14,
           backdropFilter: "blur(20px)"
         }}>
-          <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>📍 4 locais encontrados perto de ti</div>
+          <div style={{ fontSize: 12, color: "#888", marginBottom: 8 }}>📍 {venues.length} locais encontrados perto de ti</div>
           <div style={{ display: "flex", gap: 10, overflowX: "auto" }}>
             {venues.map(v => (
               <div key={v.id} style={{

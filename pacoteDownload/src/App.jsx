@@ -23,7 +23,7 @@ const venues = [
   {
     id: 2,
     name: "Rios Sport Mix",
-    type: "Club & DJ S",
+    type: "bar & Música Ao Vivo",
     category: "bar",
     city: "Rio de Janeiro",
     distance: "0.7 km",
@@ -52,7 +52,7 @@ const venues = [
     color: "#1a1a0a",
     accent: "#fbbf24",
     emoji: "🍺",
-    pin: { top: "43%", left: "22" },
+    pin: { top: "43%", left: "22%" },
   },
   {
     id: 4,
@@ -209,7 +209,6 @@ const FeedScreen = ({ setScreen, setSelectedVenue }) => (
     }}>
       <div>
         <div style={{ fontSize: 11, color: "#888", letterSpacing: 2, textTransform: "uppercase" }}>
-          Porto · Agora
         </div>
         <div style={{
           fontSize: 24, fontWeight: 800, letterSpacing: -1,
@@ -337,12 +336,7 @@ const FeedScreen = ({ setScreen, setSelectedVenue }) => (
 );
 
 const MapScreen = () => {
-  const dots = [
-    { top: "35%", left: "45%", v: venues[0] },
-    { top: "55%", left: "60%", v: venues[1] },
-    { top: "45%", left: "30%", v: venues[2] },
-    { top: "65%", left: "42%", v: venues[3] },
-  ];
+  
   return (
     <div style={{ flex: 1, position: "relative", overflow: "hidden" }}>
       {/* Fake map */}

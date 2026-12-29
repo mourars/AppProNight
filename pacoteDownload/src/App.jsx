@@ -209,8 +209,8 @@ const FeedScreen = ({ setScreen, setSelectedVenue }) => (
     }}>
       <div>
         <div style={{ fontSize: 11, color: "#888", letterSpacing: 2, textTransform: "uppercase" }}>
+          Rio de Janeiro · Agora
         </div>
-        Rio de Janeiro · Agora
         <div style={{
           fontSize: 24, fontWeight: 800, letterSpacing: -1,
           background: "linear-gradient(135deg, #c084fc, #fb7185)",
